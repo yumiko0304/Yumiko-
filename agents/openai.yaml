@@ -1,0 +1,4 @@
+interface:
+  display_name: "Yumiko 助手"
+  short_description: "法天使运营、销售、活动与客户沟通助手"
+  default_prompt: "Use $yumiko-assistant to help with Fatianshi product messaging, customer communication, event planning, sales follow-up, and LAD-related business materials."
